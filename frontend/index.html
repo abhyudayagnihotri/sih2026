@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicinal Plant & Raw Material Identification | Computer Vision AI</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Navigation Header -->
+        <header class="navbar">
+            <div class="brand">
+                <div class="brand-logo">🌿</div>
+                <div class="brand-text">
+                    <h1>PhytoVision AI</h1>
+                    <p>Medicinal Plant & Raw Material Identification System</p>
+                </div>
+            </div>
+            <div class="header-status">
+                <div class="status-indicator active"></div>
+                <span id="systemStatusText">PyTorch EfficientNet-B0 Model Ready</span>
+            </div>
+        </header>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <!-- Hero Banner -->
+            <section class="hero-banner">
+                <div class="hero-text">
+                    <h2>AI-Powered Botanical Identification</h2>
+                    <p>Upload or capture an image of a medicinal plant leaf, flower, fruit, or raw rhizome. Our deep learning computer vision model identifies the species, assesses prediction confidence, and presents traditional uses in Ayurveda & herbal science.</p>
+                </div>
+            </section>
+
+            <!-- Grid Container: Upload Zone + Sample Gallery + Results -->
+            <div class="workspace-grid">
+                
+                <!-- Left Panel: Input Methods -->
+                <div class="panel input-panel">
+                    <div class="panel-header">
+                        <h3>📷 Input Image</h3>
+                        <p>Upload a file, capture from camera, or pick a sample</p>
+                    </div>
+
+                    <!-- Drag and Drop Dropzone -->
+                    <div class="dropzone" id="dropzone">
+                        <input type="file" id="fileInput" accept="image/*" class="file-input">
+                        <div class="dropzone-content" id="dropzoneContent">
+                            <div class="upload-icon">🍃</div>
+                            <h4>Drag & Drop Plant Image Here</h4>
+                            <p>Supports JPG, PNG, WEBP (Max 10MB)</p>
+                            <div class="action-buttons">
+                                <button class="btn btn-primary" id="browseBtn">Browse Files</button>
+                                <button class="btn btn-secondary" id="cameraBtn">📷 Use Camera</button>
+                            </div>
+                        </div>
+
+                        <!-- Image Preview Container -->
+                        <div class="image-preview-container hidden" id="previewContainer">
+                            <img id="imagePreview" src="" alt="Selected Plant Preview">
+                            <div class="scan-overlay hidden" id="scanOverlay">
+                                <div class="scan-line"></div>
+                                <span class="scan-text">Processing Neural Networks...</span>
+                            </div>
+                            <button class="btn-clear" id="clearBtn" title="Remove Image">✕</button>
+                        </div>
+                    </div>
+
+                    <!-- Camera Video Container (Modal/Overlay) -->
+                    <div class="camera-modal hidden" id="cameraModal">
+                        <div class="camera-card">
+                            <h4>Camera Capture</h4>
+                            <video id="webcamVideo" autoplay playsinline></video>
+                            <canvas id="cameraCanvas" class="hidden"></canvas>
+                            <div class="camera-actions">
+                                <button class="btn btn-success" id="snapBtn">📸 Take Photo</button>
+                                <button class="btn btn-secondary" id="closeCameraBtn">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preset Samples Section -->
+                    <div class="samples-section">
+                        <h4>Or Try Sample Plant Images:</h4>
+                        <div class="samples-grid" id="samplesGrid">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Panel: Identification & Botanical Details -->
+                <div class="panel results-panel">
+                    <div class="panel-header">
+                        <h3>🔬 Identification Results</h3>
+                        <p>Deep learning classification and botanical breakdown</p>
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="results-placeholder" id="resultsPlaceholder">
+                        <div class="placeholder-icon">🔍</div>
+                        <h4>No Image Analyzed Yet</h4>
+                        <p>Upload a plant leaf or raw material image on the left to view species classification, active compounds, and traditional uses.</p>
+                    </div>
+
+                    <!-- Active Results Container -->
+                    <div class="results-content hidden" id="resultsContent">
+                        
+                        <!-- Primary Prediction Header Card -->
+                        <div class="primary-prediction-card">
+                            <div class="prediction-meta">
+                                <span class="badge-category" id="resCategory">Category</span>
+                                <h2 class="plant-name" id="resCommonName">Tulsi</h2>
+                                <h4 class="scientific-name" id="resScientificName">Ocimum sanctum</h4>
+                                <p class="family-tag" id="resFamily">Family: Lamiaceae</p>
+                            </div>
+                            <div class="confidence-gauge">
+                                <div class="gauge-circle" id="gaugeCircle">
+                                    <span class="gauge-value" id="resConfidence">94.2%</span>
+                                </div>
+                                <span class="gauge-label">Confidence Score</span>
+                            </div>
+                        </div>
+
+                        <!-- Top-3 Candidate Probabilities Visualizer -->
+                        <div class="card candidates-card">
+                            <h4>📊 Class Probability Breakdown</h4>
+                            <div class="candidate-bars" id="candidateBars">
+                                <!-- Populated dynamically -->
+                            </div>
+                        </div>
+
+                        <!-- Botanical & Traditional Info -->
+                        <div class="card info-card">
+                            <h4>📖 Plant Overview & Description</h4>
+                            <p class="plant-desc" id="resDescription">Description...</p>
+
+                            <div class="info-section">
+                                <h5>🧪 Active Chemical Compounds</h5>
+                                <div class="compounds-pills" id="resCompounds">
+                                    <!-- Pills populated dynamically -->
+                                </div>
+                            </div>
+
+                            <div class="info-section">
+                                <h5>💊 Traditional Medicinal Uses</h5>
+                                <ul class="uses-list" id="resUses">
+                                    <!-- List populated dynamically -->
+                                </ul>
+                            </div>
+
+                            <div class="info-section">
+                                <h5>👁️ Key Visual Identification Markers</h5>
+                                <p class="markers-text" id="resMarkers">Visual markers...</p>
+                            </div>
+
+                            <div class="info-section warning-box">
+                                <h5>⚠️ Precautions & Safety Notice</h5>
+                                <p class="precaution-text" id="resPrecautions">Precautions...</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Educational Disclaimer Footer -->
+            <footer class="footer-disclaimer">
+                <div class="disclaimer-content">
+                    <p><strong>Disclaimer:</strong> This system uses artificial intelligence and image classification algorithms for educational and research purposes. Visual predictions should not be used as a sole basis for self-diagnosis or therapeutic administration. Consult a certified herbalist or botanical expert prior to consuming medicinal preparations.</p>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

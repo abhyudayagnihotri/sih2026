@@ -1,0 +1,206 @@
+{
+  "tulsi": {
+    "class_name": "tulsi",
+    "common_name": "Tulsi (Holy Basil)",
+    "scientific_name": "Ocimum sanctum",
+    "family": "Lamiaceae",
+    "category": "Leaf / Whole Plant",
+    "description": "Tulsi, known as the 'Queen of Herbs', is a sacred aromatic plant widely used in Ayurveda for its adaptogenic, antimicrobial, and immunomodulatory properties.",
+    "active_compounds": ["Eugenol", "Rosmarinic Acid", "Ursolic Acid", "Carvacrol", "Linalool"],
+    "traditional_uses": [
+      "Boosts immunity and helps body cope with physical and mental stress",
+      "Relieves upper respiratory infections, coughs, and cold symptoms",
+      "Promotes cardiovascular health and regulates blood glucose",
+      "Provides natural antioxidant and anti-inflammatory activity"
+    ],
+    "precautions": "May enhance the effects of blood-thinning medications. Consult a physician before high-dose therapeutic use during pregnancy.",
+    "visual_markers": "Small green or purplish oval leaves with serrated edges, distinct clove-like aromatic scent, slender flower spikes."
+  },
+  "neem": {
+    "class_name": "neem",
+    "common_name": "Neem (Indian Lilac)",
+    "scientific_name": "Azadirachta indica",
+    "family": "Meliaceae",
+    "category": "Leaf / Raw Bark",
+    "description": "Neem is a legendary medicinal tree in traditional Indian medicine, revered for its potent antibacterial, antifungal, and blood-purifying properties.",
+    "active_compounds": ["Nimbin", "Azadirachtin", "Nimbidin", "Quercetin"],
+    "traditional_uses": [
+      "Purifies blood and treats chronic skin diseases such as acne, eczema, and psoriasis",
+      "Supports dental health and gum strength (used as tooth sticks)",
+      "Acts as a powerful natural pest repellent and agricultural fungicide",
+      "Helps balance intestinal flora and supports liver detoxification"
+    ],
+    "precautions": "Not recommended for infants, young children, or individuals trying to conceive. Avoid long-term high-dose internal consumption.",
+    "visual_markers": "Pinnate compound leaves with narrow, curved, asymmetric serrated leaflets."
+  },
+  "aloe_vera": {
+    "class_name": "aloe_vera",
+    "common_name": "Aloe Vera (Ghritkumari)",
+    "scientific_name": "Aloe barbadensis Miller",
+    "family": "Asphodelaceae",
+    "category": "Succulent Leaf / Raw Gel",
+    "description": "Aloe Vera is a succulent plant containing clear mucilaginous gel rich in vitamins, minerals, and enzymes used extensively for skin healing and digestive repair.",
+    "active_compounds": ["Aloin", "Acemannan", "Anthraquinones", "Polysaccharides", "Bradykinase"],
+    "traditional_uses": [
+      "Accelerates burn wound healing, soothing sunburns and skin irritation",
+      "Hydrates and rejuvenates skin tissue while promoting collagen synthesis",
+      "Relieves constipation and supports gut mucosal lining integrity",
+      "Helps lower fasting blood glucose levels in metabolic conditions"
+    ],
+    "precautions": "Outer leaf latex (aloin) can act as a harsh laxative. Ensure yellow latex is removed when consuming internal gel.",
+    "visual_markers": "Thick fleshy lanceolate leaves with spiny margins, arranged in a dense basal rosette."
+  },
+  "ashwagandha": {
+    "class_name": "ashwagandha",
+    "common_name": "Ashwagandha (Indian Ginseng)",
+    "scientific_name": "Withania somnifera",
+    "family": "Solanaceae",
+    "category": "Raw Root",
+    "description": "Ashwagandha is a premier Ayurvedic rasayana (rejuvenator) renowned for reducing cortisol, enhancing stamina, improving sleep quality, and restoring vitality.",
+    "active_compounds": ["Withanolides (Withaferin A)", "Sitoindosides", "Anahygrine", "Alkaloids"],
+    "traditional_uses": [
+      "Reduces chronic stress, anxiety, and elevated serum cortisol levels",
+      "Enhances physical endurance, muscle strength, and athletic performance",
+      "Supports neuroprotection, cognitive clarity, and memory retention",
+      "Promotes healthy sleep architecture and balances thyroid hormones"
+    ],
+    "precautions": "May stimulate thyroid function. Avoid in active autoimmune conditions unless supervised by a practitioner.",
+    "visual_markers": "Dull green oval leaves, small orange-red berries enclosed in paper husks, tuberous tan roots with horse-like aroma."
+  },
+  "mint": {
+    "class_name": "mint",
+    "common_name": "Mint (Pudina)",
+    "scientific_name": "Mentha spicata / Mentha piperita",
+    "family": "Lamiaceae",
+    "category": "Leaf",
+    "description": "Mint is a refreshing aromatic herb widely utilized in traditional cooling remedies, digestive teas, and respiratory inhalants.",
+    "active_compounds": ["Menthol", "Menthone", "Rosmarinic Acid", "Limonene"],
+    "traditional_uses": [
+      "Relieves indigestion, stomach cramps, nausea, and flatulence",
+      "Soothes irritable bowel syndrome (IBS) spasms through smooth muscle relaxation",
+      "Provides rapid relief from tension headaches when applied topically",
+      "Clears nasal passages and relaxes bronchial muscles"
+    ],
+    "precautions": "Excessive intake of concentrated mint oil may exacerbate gastroesophageal reflux (GERD) in sensitive individuals.",
+    "visual_markers": "Opposite crinkled dark-green leaves with visible netted veining and fresh menthol fragrance."
+  },
+  "brahmi": {
+    "class_name": "brahmi",
+    "common_name": "Brahmi (Gotu Kola / Water Hyssop)",
+    "scientific_name": "Bacopa monnieri",
+    "family": "Plantaginaceae",
+    "category": "Whole Plant",
+    "description": "Brahmi is a celebrated Ayurvedic brain tonic (Medhya Rasayana) that enhances synaptic transmission, memory acquisition, and emotional resilience.",
+    "active_compounds": ["Bacosides A & B", "Bacopasaponins", "Hersaponin", "Betulinic Acid"],
+    "traditional_uses": [
+      "Enhances memory retention, learning capacity, and mental focus",
+      "Reduces neuroinflammation and protects brain cells from oxidative damage",
+      "Calms anxiety and mental fatigue without inducing drowsiness",
+      "Supports healthy nerve signal transmission"
+    ],
+    "precautions": "May cause mild gastrointestinal upset on an empty stomach. Take with meals or ghee.",
+    "visual_markers": "Small succulent oblong green leaves arranged oppositely on creeping aquatic or wetland stems."
+  },
+  "giloy": {
+    "class_name": "giloy",
+    "common_name": "Giloy (Guduchi / Heart-leaved Tinospora)",
+    "scientific_name": "Tinospora cordifolia",
+    "family": "Menispermaceae",
+    "category": "Stem / Leaf",
+    "description": "Giloy is known as 'Amrita' (the herb of immortality) in Ayurveda for its exceptional immunomodulatory, antipyretic, and liver-protective qualities.",
+    "active_compounds": ["Tinosporin", "Cordifolioside", "Berberine", "Palmatine", "Guduchiside"],
+    "traditional_uses": [
+      "Manages recurrent fevers and enhances blood platelet counts in viral infections",
+      "Purifies blood, supports liver health, and aids in jaundice recovery",
+      "Regulates blood glucose levels and reduces diabetic complications",
+      "Relieves joint pain and inflammation in rheumatoid arthritis"
+    ],
+    "precautions": "May lower blood sugar. Monitor glucose closely if taking antidiabetic medications.",
+    "visual_markers": "Characteristic heart-shaped smooth green leaves and grayish-brown twining stem with lenticels."
+  },
+  "moringa": {
+    "class_name": "moringa",
+    "common_name": "Moringa (Drumstick Tree)",
+    "scientific_name": "Moringa oleifera",
+    "family": "Moringaceae",
+    "category": "Leaf / Seed Pod",
+    "description": "Moringa is a nutrient-dense 'superfood' rich in complete plant protein, essential amino acids, iron, vitamin C, and antioxidants.",
+    "active_compounds": ["Isothiocyanates", "Quercetin", "Chlorogenic Acid", "Beta-carotene", "Moringine"],
+    "traditional_uses": [
+      "Combats nutritional deficiencies, anemia, and fatigue",
+      "Supports healthy blood pressure and lipid metabolism",
+      "Protects liver cells against chemical toxins and oxidative stress",
+      "Promotes lactation in nursing mothers and joint flexibility"
+    ],
+    "precautions": "Moringa roots/bark contain alkaloids that should be avoided during pregnancy.",
+    "visual_markers": "Tripinnate feathery leaves composed of numerous tiny obovate green leaflets."
+  },
+  "amla": {
+    "class_name": "amla",
+    "common_name": "Amla (Indian Gooseberry)",
+    "scientific_name": "Phyllanthus emblica",
+    "family": "Phyllanthaceae",
+    "category": "Raw Fruit",
+    "description": "Amla is one of the richest natural sources of Vitamin C and polyphenols. It serves as the core ingredient of Chyawanprash for longevity and digestion.",
+    "active_compounds": ["Ascorbic Acid (Vitamin C)", "Emblicanin A & B", "Ellagic Acid", "Gallic Acid"],
+    "traditional_uses": [
+      "Strengthens hair follicles, prevents premature graying, and promotes scalp health",
+      "Enhances digestive fire (Agni), relieves hyperacidity, and balances stomach acid",
+      "Boosts ocular health and protects against age-related macular degeneration",
+      "Improves arterial elasticity and cholesterol profile"
+    ],
+    "precautions": "Can increase bleeding risk when taken alongside anticoagulant medications prior to surgery.",
+    "visual_markers": "Translucent greenish-yellow globose fruits with 6 prominent vertical striations."
+  },
+  "curry_leaf": {
+    "class_name": "curry_leaf",
+    "common_name": "Curry Leaf (Kadi Patta)",
+    "scientific_name": "Murraya koenigii",
+    "family": "Rutaceae",
+    "category": "Leaf",
+    "description": "Curry leaves are aromatic medicinal leaves deeply integrated into Indian culinary and medicinal heritage for digestive, hair, and metabolic health.",
+    "active_compounds": ["Mahanimbine", "Girinimbine", "Koenigine", "Carbazole Alkaloids"],
+    "traditional_uses": [
+      "Stimulates digestive enzymes, controlling diarrhea and dysentery",
+      "Prevents premature hair loss and strengthens root follicles",
+      "Helps manage blood glucose levels by inhibiting alpha-glucosidase",
+      "Lowers total cholesterol and triglyceride accumulation"
+    ],
+    "precautions": "Safe for culinary and medicinal consumption. Wash thoroughly to remove surface debris.",
+    "visual_markers": "Glossy dark green lanceolate pinnate leaflets emitting a rich curry aroma when crushed."
+  },
+  "turmeric": {
+    "class_name": "turmeric",
+    "common_name": "Turmeric (Haldi - Raw Rhizome)",
+    "scientific_name": "Curcuma longa",
+    "family": "Zingiberaceae",
+    "category": "Raw Rhizome",
+    "description": "Turmeric is the golden botanical superstar of natural medicine, famous for its potent anti-inflammatory, wound-healing, and anticarcinogenic research profile.",
+    "active_compounds": ["Curcumin", "Demethoxycurcumin", "Bisdemethoxycurcumin", "Turmerone"],
+    "traditional_uses": [
+      "Relieves joint stiffness and osteoarthritis pain",
+      "Accelerates skin wound healing and reduces surgical inflammation",
+      "Supports gallbladder contraction and fat digestion",
+      "Protects against chronic oxidative stress and cellular degeneration"
+    ],
+    "precautions": "High therapeutic doses may irritate stomach mucosa or interact with gallstone disease.",
+    "visual_markers": "Knobby cylindrical yellow-orange raw rhizomes with brown ringed outer skin."
+  },
+  "ginger": {
+    "class_name": "ginger",
+    "common_name": "Ginger (Adrak - Raw Rhizome)",
+    "scientific_name": "Zingiber officinale",
+    "family": "Zingiberaceae",
+    "category": "Raw Rhizome",
+    "description": "Ginger is a universally acclaimed warming spice and medicinal root that stimulates circulation, relieves nausea, and soothens respiratory discomfort.",
+    "active_compounds": ["Gingerol", "Shogaol", "Zingerone", "Paradol", "Zingiberene"],
+    "traditional_uses": [
+      "Eliminates motion sickness, morning sickness, and chemotherapy nausea",
+      "Promotes gastric emptying and alleviates bloating and indigestion",
+      "Provides pain relief for dysmenorrhea and muscular aches",
+      "Warms the body, clears mucus, and treats bronchial congestion"
+    ],
+    "precautions": "May cause mild heartburn in high doses. Use caution with active gastric ulcers.",
+    "visual_markers": "Branched tan/light brown knobby rhizome with fibrous pale-yellow aromatic flesh."
+  }
+}
